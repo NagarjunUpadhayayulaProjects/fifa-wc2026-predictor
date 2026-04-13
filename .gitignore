@@ -1,0 +1,8 @@
+# Remove *.ipynb from .gitignore — open .gitignore in Notepad and
+# delete the line that says *.ipynb, then save
+# OR run this command:
+echo __pycache__/ > .gitignore
+echo *.pyc >> .gitignore
+echo .env >> .gitignore
+echo .DS_Store >> .gitignore
+echo Thumbs.db >> .gitignore
